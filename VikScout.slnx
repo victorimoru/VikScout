@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VikScout.AppHost/VikScout.AppHost.csproj" />
+    <Project Path="src/VikScout.Core.Tests/VikScout.Core.Tests.csproj" />
+    <Project Path="src/VikScout.Core/VikScout.Core.csproj" />
+    <Project Path="src/VikScout.Dashboard/VikScout.Dashboard.csproj" />
+    <Project Path="src/VikScout.ServiceDefaults/VikScout.ServiceDefaults.csproj" />
+  </Folder>
+</Solution>
